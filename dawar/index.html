@@ -54,7 +54,7 @@ h2{font-size:20px;font-weight:700;margin:24px 4px 12px;display:flex;justify-cont
 h2 small{font-size:12.5px;color:var(--muted);font-weight:500}
 .car{display:flex;gap:12px;overflow-x:auto;padding:0 16px 6px;scroll-snap-type:x mandatory;scrollbar-width:none}
 .car::-webkit-scrollbar{display:none}
-.feat{flex:none;width:200px;scroll-snap-align:start;background:var(--card);border-radius:20px;overflow:hidden;border:1px solid var(--line);text-align:right}
+.feat{flex:none;width:200px;scroll-snap-align:start;background:var(--card);border-radius:20px;overflow:hidden;border:1px solid var(--line);text-align:start}
 .feat img{width:100%;height:150px;object-fit:cover}
 .feat div{padding:10px 12px 12px}
 .feat b{display:block;font-size:15px}
@@ -68,7 +68,7 @@ h2 small{font-size:12.5px;color:var(--muted);font-weight:500}
 .tab[aria-current=true]{background:var(--base);color:#fff;border-color:var(--base)}
 section{padding:0 16px}
 section h2{margin-top:16px}
-.item{display:flex;gap:14px;align-items:stretch;background:var(--card);border-radius:20px;padding:12px;margin-bottom:12px;border:1px solid var(--line);text-align:right;width:100%}
+.item{display:flex;gap:14px;align-items:stretch;background:var(--card);border-radius:20px;padding:12px;margin-bottom:12px;border:1px solid var(--line);text-align:start;width:100%}
 .item .txt{flex:1;min-width:0;display:flex;flex-direction:column}
 .item b{font-size:16px}
 .item p{font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.55}
@@ -82,7 +82,7 @@ section h2{margin-top:16px}
 /* cart bar */
 .bar{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);width:min(448px,calc(100% - 32px));background:var(--base);color:#fff;border-radius:20px;padding:15px 18px;display:flex;justify-content:space-between;align-items:center;font-weight:700;box-shadow:0 16px 34px -12px rgba(0,0,0,.55);z-index:10}
 .bar[hidden]{display:none}
-.bar .n{background:var(--accent);border-radius:10px;padding:2px 10px;margin-left:10px}
+.bar .n{background:var(--accent);border-radius:10px;padding:2px 10px;margin-inline-end:10px}
 .bump{animation:bump .3s}
 @keyframes bump{50%{transform:translateX(-50%) scale(1.04)}}
 
@@ -98,13 +98,14 @@ section h2{margin-top:16px}
 .ddesc{color:var(--muted);font-size:14px;margin-top:6px;line-height:1.6}
 .opt h4{font-size:15px;margin:18px 0 8px;display:flex;justify-content:space-between}
 .opt h4 small{color:var(--muted);font-weight:500;font-size:12px}
-.chk{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px;font-size:14.5px;width:100%;text-align:right}
+.chk{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px;font-size:14.5px;width:100%;text-align:start}
 .chk[aria-pressed=true]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,#fff)}
-.chk i{width:22px;height:22px;border-radius:7px;border:2px solid #cfc4b6;flex:none;display:grid;place-items:center;font-style:normal;font-size:14px;color:#fff;margin-left:10px}
+.chk i{width:22px;height:22px;border-radius:7px;border:2px solid #cfc4b6;flex:none;display:grid;place-items:center;font-style:normal;font-size:14px;color:#fff;margin-inline-start:10px}
 .chk[aria-pressed=true] i{background:var(--accent);border-color:var(--accent)}
 .chk span{flex:1}
-.chk em{font-style:normal;color:var(--muted);font-size:13px}
+.chk em{font-style:normal;margin-inline:8px;color:var(--muted);font-size:13px}
 .qrow{display:flex;gap:12px;align-items:center;margin-top:18px}
+[dir=ltr] .stepper{flex-direction:row-reverse}
 .stepper{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px}
 .stepper button{width:44px;height:48px;font-size:22px}
 .stepper span{min-width:28px;text-align:center;font-weight:700}
@@ -135,7 +136,7 @@ input,textarea{width:100%;font:inherit;padding:12px 14px;border-radius:14px;bord
 .wa{background:#0b141a;border-radius:18px;padding:14px;margin-top:6px}
 .wa .hdr{display:flex;align-items:center;gap:8px;color:#e9edef;font-size:13px;font-weight:600;margin-bottom:10px}
 .wa .hdr i{width:26px;height:26px;border-radius:50%;background:var(--ok);display:grid;place-items:center;font-style:normal}
-.bubble{background:#005c4b;color:#e9edef;border-radius:12px 0 12px 12px;padding:10px 12px;font-size:13px;white-space:pre-wrap;line-height:1.7;margin-right:auto;max-width:92%}
+.bubble{background:#005c4b;color:#e9edef;border-radius:12px 0 12px 12px;padding:10px 12px;font-size:13px;white-space:pre-wrap;line-height:1.7;margin-left:auto;max-width:92%}
 .note{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.7}
 .perks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
 .perks div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:12.5px;line-height:1.5}
@@ -145,66 +146,66 @@ footer{text-align:center;font-size:11.5px;color:var(--muted);padding:22px 20px 0
 </style>
 </head>
 <body>
-<div class="demo">نموذج تجريبي خاص لإدارة <b id="dname"></b> · ليس موقع الطلبات الرسمي بعد</div>
+<div class="demo" id="demoStrip"></div>
 <header>
   <div class="hero"><img id="heroImg" alt="">
-    <div class="in"><div class="logo" id="logo"></div><div><h1 class="disp" id="name"></h1><div class="tag" id="tagline"></div><div class="open"><i></i><span id="openTxt">مفتوح الحين</span></div></div></div>
+    <div class="in"><div class="logo" id="logo"></div><div><h1 class="disp" id="name"></h1><div class="tag" id="tagline"></div><div class="open"><i></i><span data-t="open"></span></div></div></div>
   </div>
   <div class="stats" id="stats"></div>
 </header>
 <div class="wrap">
-  <div class="mode" role="group" aria-label="طريقة الاستلام">
-    <button type="button" aria-pressed="true" data-mode="delivery">🛵 توصيل</button>
-    <button type="button" aria-pressed="false" data-mode="pickup">🏪 استلام من الفرع</button>
+  <div class="mode" role="group" data-t-aria="modeAria">
+    <button type="button" aria-pressed="true" data-mode="delivery" data-t="delivery"></button>
+    <button type="button" aria-pressed="false" data-mode="pickup" data-t="pickup"></button>
   </div>
   <div class="offer" id="offer"></div>
 </div>
-<h2 class="wrap" style="margin-inline:20px">الأكثر طلباً <small>اسحب ←</small></h2>
+<h2 class="wrap" style="margin-inline:20px"><span data-t="popular"></span> <small data-t="swipe"></small></h2>
 <div class="car" id="featured"></div>
-<nav class="tabs" id="tabs" aria-label="أقسام المنيو"></nav>
+<nav class="tabs" id="tabs" data-t-aria="menuAria"></nav>
 <main id="menu"></main>
 <footer id="foot"></footer>
 
-<button class="bar" id="bar" hidden type="button"><span><span class="n" id="count">0</span>عرض السلة</span><span id="barSum"></span></button>
+<button class="bar" id="bar" hidden type="button"><span><span class="n" id="count">0</span><span data-t="viewCart"></span></span><span id="barSum"></span></button>
 
 <!-- item -->
 <div class="sheet" id="itemSheet" hidden role="dialog" aria-modal="true" aria-labelledby="dName"><div class="panel">
-  <button class="x" data-close aria-label="إغلاق">×</button>
+  <button class="x" data-close data-t-aria="close">×</button>
   <img class="dimg" id="dImg" alt="">
   <div class="pad">
     <h3 class="dname disp" id="dName"></h3><div class="dprice" id="dPrice"></div><p class="ddesc" id="dDesc"></p>
     <div class="opt" id="dOpts"></div>
-    <label for="dNote">ملاحظة على الصنف</label><input id="dNote" placeholder="مثال: بدون بصل">
-    <div class="qrow"><div class="stepper"><button type="button" id="dPlus" aria-label="زيادة">+</button><span id="dQty">1</span><button type="button" id="dMinus" aria-label="إنقاص">−</button></div>
-      <button class="cta" id="dAdd" type="button"><span>أضف للسلة</span><span id="dTotal"></span></button></div>
+    <label for="dNote" data-t="itemNote"></label><input id="dNote" data-t-ph="itemNotePh">
+    <div class="qrow"><div class="stepper"><button type="button" id="dPlus" data-t-aria="more">+</button><span id="dQty">1</span><button type="button" id="dMinus" data-t-aria="less">−</button></div>
+      <button class="cta" id="dAdd" type="button"><span data-t="addToCart"></span><span id="dTotal"></span></button></div>
   </div>
 </div></div>
 
 <!-- cart -->
 <div class="sheet" id="cartSheet" hidden role="dialog" aria-modal="true" aria-labelledby="cTitle"><div class="panel"><div class="pad">
-  <button class="x" data-close aria-label="إغلاق">×</button>
-  <h3 id="cTitle">سلة الطلب</h3>
+  <button class="x" data-close data-t-aria="close">×</button>
+  <h3 id="cTitle" data-t="cart"></h3>
   <div id="lines"></div>
   <div class="sum" id="sum"></div>
-  <label for="cname">الاسم</label><input id="cname" autocomplete="name" placeholder="اسمك">
-  <div id="addrBox"><label>موقع التوصيل</label><button class="loc" id="locBtn" type="button">📍 <span id="locTxt">حدد موقعي على الخريطة</span></button>
-    <input id="caddr" style="margin-top:8px" placeholder="الحي، أقرب معلم (اختياري)"></div>
-  <label>طريقة الدفع</label>
-  <div class="pays" role="group" aria-label="طريقة الدفع"><button class="pay" type="button" aria-pressed="true">مدى</button><button class="pay" type="button" aria-pressed="false">Apple Pay</button><button class="pay" type="button" aria-pressed="false">كاش</button></div>
-  <button class="cta full" id="send" type="button">تأكيد الطلب</button>
+  <label for="cname" data-t="name"></label><input id="cname" autocomplete="name" data-t-ph="namePh">
+  <div id="addrBox"><label data-t="where"></label><button class="loc" id="locBtn" type="button">📍 <span id="locTxt" data-t="pin"></span></button>
+    <input id="caddr" style="margin-top:8px" data-t-ph="addrPh"></div>
+  <label data-t="payLabel"></label>
+  <div class="pays" role="group" id="pays" data-t-aria="payLabel"></div>
+  <button class="cta full" id="send" type="button" data-t="confirm"></button>
 </div></div></div>
 
 <!-- done -->
 <div class="sheet" id="doneSheet" hidden role="dialog" aria-modal="true" aria-labelledby="tTitle"><div class="panel">
-  <button class="x" data-close aria-label="إغلاق" style="background:rgba(255,255,255,.2);color:#fff">×</button>
-  <div class="track"><div class="big disp" id="tTitle">وصل طلبك للمطعم 🎉</div><p>هذي تجربة: كذا بالضبط يشوفها عميلكم</p>
+  <button class="x" data-close data-t-aria="close" style="background:rgba(255,255,255,.2);color:#fff">×</button>
+  <div class="track"><div class="big disp" id="tTitle" data-t="sentTitle"></div><p data-t="sentSub"></p>
     <div class="steps"><div><i></i></div><div><i></i></div><div><i></i></div><div><i></i></div></div>
-    <div class="slabels"><span>استلمنا الطلب</span><span>يتجهز</span><span>مع المندوب</span><span>وصل</span></div></div>
+    <div class="slabels"><span data-t="s1"></span><span data-t="s2"></span><span data-t="s3"></span><span data-t="s4"></span></div></div>
   <div class="pad">
-    <div style="font-weight:700;font-size:15px">وهكذا يوصلكم الطلب على واتساب المطعم 👇</div>
+    <div style="font-weight:700;font-size:15px" data-t="howArrives"></div>
     <div class="wa"><div class="hdr"><i>✓</i><span id="waHdr"></span></div><div class="bubble" id="preview"></div></div>
-    <div class="perks"><div><b>٠٪ عمولة</b>الطلب يوصلكم كامل</div><div><b>العملاء لكم</b>أرقامهم وطلباتهم عندكم</div><div><b>عروضكم</b>ترسلونها لهم مباشرة</div><div><b>رابط واحد</b>تيك توك، قوقل ماب، QR</div></div>
-    <button class="cta full green" id="activate" type="button">أبغى أفعّل هذا لمطعمي</button>
+    <div class="perks" id="perks"></div>
+    <button class="cta full green" id="activate" type="button" data-t="activate"></button>
     <p class="note" id="actNote"></p>
   </div>
 </div></div>
@@ -212,23 +213,66 @@ footer{text-align:center;font-size:11.5px;color:var(--muted);padding:22px 20px 0
 <script id="data" type="application/json">{"slug":"dawar","name":"دوار الشاورما","city":"الباحة","tagline":"طعم أصيل… جودة تستحق","logo":"./logo.png","hero":"../assets/photos/hero.webp","color":{"base":"#1A120D","accent":"#E8590C"},"stats":[["الباحة","المدينة"],["٢٥-٣٥ د","وقت التوصيل"],["٥ ر.س","رسوم التوصيل"]],"deliveryFee":5,"offer":{"big":"١٠٪","title":"خصم أول طلب من الرابط","sub":"عرض تقدرون تتحكمون فيه من لوحة التحكم"},"featured":[0,6,11,14],"footnote":"المنيو والأسعار من قائمة دوار الشاورما، والصور تجريبية، وعند التفعيل نحط صور أطباقكم الحقيقية","activateNote":"بعد التفعيل تحطون الرابط في بايو التيك توك والانستقرام، وعلى قوقل ماب، وكـ QR على الأكياس والطاولات.","categories":[{"name":"شاورما ساندوتش","options":[{"title":"الحرارة","hint":"اختر واحد","choices":[{"name":"عادي","price":0},{"name":"حار","price":0}]}],"items":[{"name":"صاروخ","desc":"","price":9,"img":"../assets/photos/wrap-chicken.webp"},{"name":"صاروخ مع جبنة","desc":"","price":10,"img":"../assets/photos/wrap-halves.webp"},{"name":"ساندوتش صغير","desc":"","price":7,"img":"../assets/photos/wrap-spicy.webp"},{"name":"ساندوتش صغير مع جبنة","desc":"","price":8,"img":"../assets/photos/wrap-beef.webp"}]},{"name":"شاورما صحن","items":[{"name":"صحن عربي تربل","desc":"","price":30,"img":"../assets/photos/platter.webp"},{"name":"صحن عربي تربل مع جبنة","desc":"","price":33,"img":"../assets/photos/arabi-2.webp"},{"name":"صحن عربي كبير","desc":"","price":20,"img":"../assets/photos/arabi.webp"},{"name":"صحن عربي كبير مع جبنة","desc":"","price":22,"img":"../assets/photos/arabi-2.webp"},{"name":"صحن عربي صغير","desc":"","price":15,"img":"../assets/photos/plate.webp"},{"name":"صحن عربي صغير مع جبنة","desc":"","price":16,"img":"../assets/photos/plate.webp"},{"name":"صحن عربي تشيز (غاويص)","desc":"","price":23,"img":"../assets/photos/arabi-2.webp"},{"name":"كلوب شاورما","desc":"","price":25,"img":"../assets/photos/meal-saj.webp"},{"name":"صحن بطاطس سادة","desc":"","price":7,"img":"../assets/photos/fries.webp"},{"name":"صحن بطاطس مخلوط مع جبن","desc":"","price":12,"img":"../assets/photos/cheese-fries.webp"}]},{"name":"شاورما باشكا","items":[{"name":"باشكا","desc":"","price":20,"img":"../assets/photos/platter.webp"},{"name":"باشكا مع جبنة","desc":"","price":22,"img":"../assets/photos/platter.webp"},{"name":"تشيكن فرايز","desc":"","price":22,"img":"../assets/photos/cheese-fries.webp"}]}],"contact":"923284842596"}</script>
 <script>
 const R = JSON.parse(document.getElementById('data').textContent);
+const STR = {
+  ar: {
+    demo: (n) => `نموذج تجريبي خاص لإدارة <b>${n}</b> · ليس موقع الطلبات الرسمي بعد`,
+    open: 'مفتوح الحين', modeAria: 'طريقة الاستلام', delivery: '🛵 توصيل', pickup: '🏪 استلام من الفرع',
+    popular: 'الأكثر طلباً', swipe: 'اسحب ←', hot: '🔥 الأكثر طلباً', menuAria: 'أقسام المنيو', viewCart: 'عرض السلة',
+    close: 'إغلاق', itemNote: 'ملاحظة على الصنف', itemNotePh: 'مثال: بدون بصل', more: 'زيادة', less: 'إنقاص',
+    addToCart: 'أضف للسلة', cart: 'سلة الطلب', name: 'الاسم', namePh: 'اسمك', where: 'موقع التوصيل',
+    pin: 'حدد موقعي على الخريطة', pinning: 'جاري تحديد الموقع…', pinned: 'تم تحديد موقعك ✓', pinnedApprox: 'تم تحديد موقع تقريبي ✓',
+    addrPh: 'الحي، أقرب معلم (اختياري)', payLabel: 'طريقة الدفع', confirm: 'تأكيد الطلب',
+    sentTitle: 'وصل طلبك للمطعم 🎉', sentSub: 'هذي تجربة: كذا بالضبط يشوفها عميلكم',
+    s1: 'استلمنا الطلب', s2: 'يتجهز', s3: 'مع المندوب', s4: 'وصل', howArrives: 'وهكذا يوصلكم الطلب على واتساب المطعم 👇',
+    perks: [['٠٪ عمولة', 'الطلب يوصلكم كامل'], ['العملاء لكم', 'أرقامهم وطلباتهم عندكم'], ['عروضكم', 'ترسلونها لهم مباشرة'], ['رابط واحد', 'تيك توك، قوقل ماب، QR']],
+    activate: 'أبغى أفعّل هذا لمطعمي', optional: 'اختياري', free: 'مجاناً', sep: '، ', subtotal: 'المجموع', fee: 'التوصيل', total: 'الإجمالي',
+    logo: 'شعار', wa: 'واتساب', newOrder: 'طلب جديد', pay: 'الدفع', guest: 'عميل', onMap: 'الموقع على الخريطة',
+    activateMsg: (n) => `السلام عليكم، جربت رابط الطلبات التجريبي لـ ${n} وأبغى أعرف تفاصيل التفعيل`,
+    payments: ['مدى', 'Apple Pay', 'كاش'], currency: 'ر.س',
+  },
+  en: {
+    demo: (n) => `Private demo for the owners of <b>${n}</b> · not their live ordering site yet`,
+    open: 'Open now', modeAria: 'Order type', delivery: '🛵 Delivery', pickup: '🏪 Collection',
+    popular: 'Most ordered', swipe: 'swipe →', hot: '🔥 Popular', menuAria: 'Menu sections', viewCart: 'View basket',
+    close: 'Close', itemNote: 'Note for the kitchen', itemNotePh: 'e.g. no onions', more: 'Add one', less: 'Remove one',
+    addToCart: 'Add to basket', cart: 'Your basket', name: 'Name', namePh: 'Your name', where: 'Delivery address',
+    pin: 'Use my location', pinning: 'Finding you…', pinned: 'Location set ✓', pinnedApprox: 'Approximate location set ✓',
+    addrPh: 'House number, street, postcode', payLabel: 'Payment', confirm: 'Place order',
+    sentTitle: 'Order sent to the restaurant 🎉', sentSub: 'This is a demo: exactly what your customers will see',
+    s1: 'Received', s2: 'Cooking', s3: 'On the way', s4: 'Delivered', howArrives: 'And this is how the order reaches you on WhatsApp 👇',
+    perks: [['0% commission', 'You keep the full order'], ['Your customers', 'Their numbers stay with you'], ['Your offers', 'Send deals straight to them'], ['One link', 'Instagram, Google, QR on bags']],
+    activate: 'I want this for my restaurant', optional: 'optional', free: 'free', sep: ', ', subtotal: 'Subtotal', fee: 'Delivery', total: 'Total',
+    logo: 'logo', wa: 'WhatsApp ·', newOrder: 'New order', pay: 'Payment', guest: 'Customer', onMap: 'pinned on map',
+    activateMsg: (n) => `Hi, I tried the demo ordering link for ${n} and would like to know how to activate it`,
+    payments: ['Card', 'Apple Pay', 'Cash'], currency: '£',
+  },
+};
+const T = STR[R.lang || 'ar'];
 const $ = (id) => document.getElementById(id);
-const cur = R.currency || 'ر.س';
-const fmt = (n) => (Math.round(n * 100) / 100).toLocaleString('en') + ' ' + cur;
+const cur = R.currency || T.currency;
+const prefix = R.currencyPrefix ?? (R.lang === 'en');
+const fmt = (n) => { const v = (Math.round(n * 100) / 100).toLocaleString('en', R.decimals ? { minimumFractionDigits: 2, maximumFractionDigits: 2 } : {}); return prefix ? cur + v : v + ' ' + cur; };
+document.querySelectorAll('[data-t]').forEach((e) => (e.textContent = T[e.dataset.t]));
+document.querySelectorAll('[data-t-ph]').forEach((e) => (e.placeholder = T[e.dataset.tPh]));
+document.querySelectorAll('[data-t-aria]').forEach((e) => e.setAttribute('aria-label', T[e.dataset.tAria]));
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+$('demoStrip').innerHTML = T.demo(esc(R.name));
+$('perks').innerHTML = T.perks.map(([b, s]) => `<div><b>${b}</b>${s}</div>`).join('');
+$('pays').innerHTML = (R.payments || T.payments).map((p, i) => `<button class="pay" type="button" aria-pressed="${i === 0}">${p}</button>`).join('');
 const css = document.documentElement.style;
 css.setProperty('--base', R.color.base); css.setProperty('--accent', R.color.accent);
-$('dname').textContent = R.name; $('name').textContent = R.name; $('tagline').textContent = R.tagline || R.city;
-$('heroImg').src = R.hero; $('logo').innerHTML = R.logo ? `<img src="${R.logo}" alt="شعار ${R.name}">` : [...R.name][0];
+$('name').textContent = R.name; $('tagline').textContent = R.tagline || R.city;
+$('heroImg').src = R.hero; $('logo').innerHTML = R.logo ? `<img src="${R.logo}" alt="${esc(R.name)} ${T.logo}">` : esc([...R.name][0]);
 $('stats').innerHTML = (R.stats || []).map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join('');
 $('offer').innerHTML = R.offer ? `<div class="pct disp">${R.offer.big}</div><div><b>${R.offer.title}</b><span>${R.offer.sub}</span></div>` : '';
 if (!R.offer) $('offer').remove();
 $('foot').textContent = R.footnote || '';
-$('waHdr').textContent = 'واتساب ' + R.name;
+$('waHdr').textContent = T.wa + ' ' + R.name;
 $('actNote').textContent = R.activateNote || '';
 
 const items = []; R.categories.forEach((c, ci) => c.items.forEach((it) => items.push({ ...it, ci })));
 const card = (it, k) => `<button class="item" type="button" data-k="${k}"><div class="txt"><b>${it.name}</b>${it.desc ? `<p>${it.desc}</p>` : ''}<div class="row"><span class="price">${fmt(it.price)}</span><span class="add" id="a${k}" aria-hidden="true">+</span></div></div>${it.img ? `<div class="pic"><img src="${it.img}" alt="" loading="${k < 4 ? 'eager' : 'lazy'}"></div>` : ''}</button>`;
-$('featured').innerHTML = (R.featured || []).map((k) => { const it = items[k]; return `<button class="feat" type="button" data-k="${k}" style="position:relative"><span class="hot">🔥 الأكثر طلباً</span><img src="${it.img}" alt=""><div><b>${it.name}</b><em>${fmt(it.price)}</em></div></button>`; }).join('');
+$('featured').innerHTML = (R.featured || []).map((k) => { const it = items[k]; return `<button class="feat" type="button" data-k="${k}" style="position:relative"><span class="hot">${T.hot}</span><img src="${it.img}" alt=""><div><b>${it.name}</b><em>${fmt(it.price)}</em></div></button>`; }).join('');
 let k0 = 0;
 $('tabs').innerHTML = R.categories.map((c, i) => `<button class="tab" type="button" data-i="${i}" aria-current="${i === 0}">${c.name}</button>`).join('');
 $('menu').innerHTML = R.categories.map((c, i) => `<section id="c${i}"><h2>${c.name}</h2>${c.items.map(() => card(items[k0], k0++)).join('')}</section>`).join('');
@@ -254,7 +298,7 @@ function itemTotal() { return (items[cur_].price + [...picks].reduce((s, o) => s
 function openItem(k) {
   cur_ = k; qty = 1; picks = new Set(); const it = items[k];
   $('dImg').src = it.img || R.hero; $('dName').textContent = it.name; $('dPrice').textContent = fmt(it.price); $('dDesc').textContent = it.desc || ''; $('dNote').value = '';
-  $('dOpts').innerHTML = opts(it).map((g, gi) => `<h4>${g.title}<small>${g.hint || 'اختياري'}</small></h4>${g.choices.map((o, oi) => `<button class="chk" type="button" aria-pressed="false" data-g="${gi}" data-o="${oi}"><span>${o.name}</span><em>${o.price ? fmt(o.price) : 'مجاناً'}</em><i>✓</i></button>`).join('')}`).join('');
+  $('dOpts').innerHTML = opts(it).map((g, gi) => `<h4>${g.title}<small>${g.hint || T.optional}</small></h4>${g.choices.map((o, oi) => `<button class="chk" type="button" aria-pressed="false" data-g="${gi}" data-o="${oi}"><span>${o.name}</span><em>${o.price ? (R.lang === 'en' ? '+' : '') + fmt(o.price) : T.free}</em><i>✓</i></button>`).join('')}`).join('');
   $('dQty').textContent = 1; $('dTotal').textContent = fmt(itemTotal()); open('itemSheet');
 }
 $('dOpts').addEventListener('click', (e) => { const b = e.target.closest('.chk'); if (!b) return;
@@ -266,7 +310,7 @@ document.body.addEventListener('click', (e) => { const b = e.target.closest('[da
 
 // cart
 const cart = [];
-$('dAdd').onclick = () => { const it = items[cur_];
+$('dAdd').onclick = () => {
   cart.push({ k: cur_, qty, opts: [...picks], note: $('dNote').value.trim(), total: itemTotal() });
   shut(); renderCart(); $('bar').classList.remove('bump'); void $('bar').offsetWidth; $('bar').classList.add('bump'); };
 const sub = () => cart.reduce((s, l) => s + l.total, 0);
@@ -276,30 +320,27 @@ function renderCart() {
   $('bar').hidden = !n; $('count').textContent = n; $('barSum').textContent = fmt(sub());
   const perItem = new Map(); cart.forEach((l) => perItem.set(l.k, (perItem.get(l.k) || 0) + l.qty));
   items.forEach((_, k) => { const a = $('a' + k); if (!a) return; const q = perItem.get(k); a.className = q ? 'inq' : 'add'; a.textContent = q ? q : '+'; });
-  $('lines').innerHTML = cart.map((l, i) => `<div class="line"><div>${l.qty} × ${items[l.k].name}${l.opts.length || l.note ? `<small>${[...l.opts.map((o) => o.name), l.note].filter(Boolean).join('، ')}</small>` : ''}</div><div>${fmt(l.total)}</div></div>`).join('');
-  $('sum').innerHTML = `<div><span>المجموع</span><span>${fmt(sub())}</span></div>${mode === 'delivery' ? `<div><span>التوصيل</span><span>${fmt(fee())}</span></div>` : ''}<div class="t"><span>الإجمالي</span><span>${fmt(sub() + fee())}</span></div>`;
+  $('lines').innerHTML = cart.map((l) => `<div class="line"><div>${l.qty} × ${items[l.k].name}${l.opts.length || l.note ? `<small>${[...l.opts.map((o) => o.name), esc(l.note)].filter(Boolean).join(T.sep)}</small>` : ''}</div><div>${fmt(l.total)}</div></div>`).join('');
+  $('sum').innerHTML = `<div><span>${T.subtotal}</span><span>${fmt(sub())}</span></div>${mode === 'delivery' ? `<div><span>${T.fee}</span><span>${fmt(fee())}</span></div>` : ''}<div class="t"><span>${T.total}</span><span>${fmt(sub() + fee())}</span></div>`;
   $('addrBox').hidden = mode !== 'delivery';
 }
 $('bar').onclick = () => { renderCart(); open('cartSheet'); };
-$('locBtn').onclick = () => { $('locTxt').textContent = 'جاري تحديد الموقع…';
-  const done = (ok) => ($('locTxt').textContent = ok ? 'تم تحديد موقعك ✓' : 'تم تحديد موقع تقريبي ✓');
+$('locBtn').onclick = () => { $('locTxt').textContent = T.pinning;
+  const done = (ok) => ($('locTxt').textContent = ok ? T.pinned : T.pinnedApprox);
   if (navigator.geolocation) navigator.geolocation.getCurrentPosition(() => done(true), () => done(false), { timeout: 6000 }); else done(false); };
 
 $('send').onclick = () => {
   const pay = document.querySelector('.pay[aria-pressed=true]').textContent.trim();
-  const lines = cart.map((l) => `• ${l.qty} × ${items[l.k].name}${l.opts.length ? ' (' + l.opts.map((o) => o.name).join('، ') + ')' : ''}${l.note ? ' – ' + l.note : ''}`).join('\n');
-  $('preview').textContent = `🛎️ طلب جديد #${1000 + Math.floor(Math.random() * 9000)}\n` +
-    `${mode === 'delivery' ? '🛵 توصيل' : '🏪 استلام من الفرع'} · الدفع: ${pay}\n` +
-    `👤 ${$('cname').value.trim() || 'عميل'}\n` + (mode === 'delivery' ? `📍 ${$('caddr').value.trim() || 'الموقع على الخريطة'}\n` : '') +
-    `\n${lines}\n\nالإجمالي: ${fmt(sub() + fee())}`;
+  const lines = cart.map((l) => `• ${l.qty} × ${items[l.k].name}${l.opts.length ? ' (' + l.opts.map((o) => o.name).join(T.sep) + ')' : ''}${l.note ? ' – ' + l.note : ''}`).join('\n');
+  $('preview').textContent = `🛎️ ${T.newOrder} #${1000 + Math.floor(Math.random() * 9000)}\n` +
+    `${mode === 'delivery' ? T.delivery : T.pickup} · ${T.pay}: ${pay}\n` +
+    `👤 ${$('cname').value.trim() || T.guest}\n` + (mode === 'delivery' ? `📍 ${$('caddr').value.trim() || T.onMap}\n` : '') +
+    `\n${lines}\n\n${T.total}: ${fmt(sub() + fee())}`;
   open('doneSheet');
   const bars = document.querySelectorAll('.steps i'); bars.forEach((b) => (b.style.width = '0'));
   bars.forEach((b, i) => setTimeout(() => (b.style.width = '100%'), 300 + i * 900));
 };
-$('activate').onclick = () => {
-  const text = `السلام عليكم، جربت رابط الطلبات التجريبي لـ ${R.name} وأبغى أعرف تفاصيل التفعيل`;
-  window.open(`https://wa.me/${R.contact}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
-};
+$('activate').onclick = () => window.open(`https://wa.me/${R.contact}?text=${encodeURIComponent(T.activateMsg(R.name))}`, '_blank', 'noopener');
 </script>
 </body>
 </html>
